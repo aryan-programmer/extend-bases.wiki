@@ -1,8 +1,35 @@
 # extend-bases: Handy manual
 
+- [Installation](#Installation)
 - [The `bases` method](#the--bases--method)
 - [The `defineProperties` method](#the--defineproperties--method)
 - [The `isInstanceOf` method](#the--isinstanceof--method)
+
+## Installation
+
+Simply run:
+
+```
+npm add extend-bases
+```
+
+Or:
+
+```
+yarn add extend-bases
+```
+
+To import:
+
+```typescript
+import {bases, defineProperties, isInstanceOf} from "extend-bases";
+```
+
+Or:
+
+```typescript
+const {bases, defineProperties, isInstanceOf} = require("extend-bases");
+```
 
 ## The `bases` method
 
@@ -96,5 +123,6 @@ isInstanceOf(<obj>, <class>)
 
 where `<obj>` is the object and `<class>` is the class.
 
-<br>
+
+
 And, that’s it, this library is just that simple.
