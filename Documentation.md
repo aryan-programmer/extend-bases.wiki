@@ -48,7 +48,7 @@ Thus, this problem can be avoided by using the <code>defineProperties</code> met
 
 ### Parameters
 
-- ##### `...baseClasses: TBases(extends Ctor[])`: The base classes to be inherited.
+- `...baseClasses: TBases(extends Ctor[])`: The base classes to be inherited.
 
 ### Returns
 
