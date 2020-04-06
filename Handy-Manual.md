@@ -96,6 +96,5 @@ isInstanceOf(<obj>, <class>)
 
 where `<obj>` is the object and `<class>` is the class.
 
-
-
+<br>
 And, that’s it, this library is just that simple.
